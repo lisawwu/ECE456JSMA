@@ -1,0 +1,16 @@
+JSMA Attack Summary
+===================
+attacked_samples: 30
+successful_targeted_attacks: 30
+targeted_success_rate: 1.0
+mean_pixels_changed: 34.86666666666667
+mean_l0_fraction: 0.04447278911564626
+mean_target_confidence: 0.5676108469565709
+theta: 1.0
+gamma: 0.15
+
+Extra Statistics from CSV
+-------------------------
+Median pixels changed: 29.0
+Median L0 fraction: 0.0369897959183673
+Median steps: 15.5
